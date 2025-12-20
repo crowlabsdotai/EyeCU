@@ -131,7 +131,7 @@ Cross-video investigation using extracted segments as reference:
 
 ## Videos and Data
 
-Sample videos downloaded from [@MasivelOn](https://www.youtube.com/@MasivelOn) YouTube channel.
+Sample videos downloaded from our favorite [@MasivelOn](https://www.youtube.com/@MasivelOn) YouTube channel.
 
 Utilities:
 - `dataDownloader.py`: Download videos from YouTube
