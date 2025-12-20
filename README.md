@@ -76,7 +76,6 @@ conda activate EyeCU
 wget https://ollama.com/download/ollama-linux-amd64.tgz
 tar -xvzf ollama-linux-amd64.tgz
 ./bin/ollama pull qwen3
-./bin/ollama serve
 
 # Download models
 huggingface-cli download Qwen/Qwen2-VL-2B-Instruct --local-dir ./qwen2-vl-2b
@@ -94,6 +93,10 @@ cd ..
 ### Starting the System
 
 ```bash
+
+# Start Ollama
+./bin/ollama serve
+
 # Start Embedding and VLM service (recommended)
 python VLMService-vlm2vec.py
 
@@ -131,7 +134,7 @@ Cross-video investigation using extracted segments as reference:
 
 ## Videos and Data
 
-Sample videos downloaded from our favorite [@MasivelOn](https://www.youtube.com/@MasivelOn) YouTube channel.
+Sample videos downloaded from [@MasivelOn](https://www.youtube.com/@MasivelOn) our favorite YouTube channel.
 
 Utilities:
 - `dataDownloader.py`: Download videos from YouTube
