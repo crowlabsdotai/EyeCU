@@ -10,7 +10,7 @@ EyeCU is a multimodal video intelligence platform that combines multimodal embed
 
 It has two use cases:
 - **Offline investigation**: Search and analyze videos that are already segmented, indexed, and saved in the vector database
-- **Real-time detection and screening**: Video segments are evaluated and logged against predefined instructions (`instructions.json`) while being fed to the system (not yet integrated in UI)
+- **Real-time detection and screening**: Video segments are evaluated and logged against predefined instructions, `instructions.json`, while being fed to the system (not yet integrated in UI)
 
 ## How It Works
 
