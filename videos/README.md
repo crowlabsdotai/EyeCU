@@ -1,2 +1,2 @@
 # Videos folder
-This folder holds vidoes that are going to be indiced and embeddings be dumped in the vector database.
+This folder contains videos that will be indexed and whose embeddings will be stored in the vector database.
