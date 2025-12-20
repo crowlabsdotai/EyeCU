@@ -15,7 +15,7 @@ It has two use cases:
 ## How It Works
 
 1. **Indexing**: Videos are split into segments, embedded using VLM2Vec, and stored in ChromaDB
-2. **Search**: User queries are embedded and matched against the video database
+2. **Search**: User queries are embedded using VLM2Vec and matched against the video database
 3. **Analysis**: Retrieved segments are analyzed using vision-language models, Qwen2-VL, to generate captions
 4. **Synthesis**: Multi-agent system collaborates to provide comprehensive answers with evidence
 
