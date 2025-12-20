@@ -10,7 +10,7 @@ EyeCU is a multimodal video intelligence platform that combines multimodal embed
 
 It has two use cases:
 - **Offline investigation**: Search and analyze videos that are already segmented, indexed, and saved in the vector database
-- **Real-time detection/screening**: Video segments are evaluated and logged against predefined instructions while being fed to the system (not yet integrated in UI)
+- **Real-time detection and screening**: Video segments are evaluated and logged against predefined instructions while being fed to the system (not yet integrated in UI)
 
 ## How It Works
 
@@ -55,14 +55,7 @@ Coordinates agents and provides the user interface:
 - **GroupChatManager**: Manages agent collaboration
 - Gradio interface with real-time output streaming
 
-### Deprecated Metadata
-1. Audio Language Model Mellow
-2. YOLO
-3. Pose Estimation
-
-
 <img src="./UI.gif" width="2048"/>
-
 
 ## Installation/Deployment (tested with an L4 notebook on OVH Cloud)
 
@@ -95,11 +88,10 @@ cd ..
 ### Starting the System
 
 ```bash
-
 # Start Ollama
 ./bin/ollama serve
 
-# Start Embedding and VLM service (recommended)
+# Start embedding and VLM service (recommended)
 python VLMService-vlm2vec.py
 
 # Alternative VLM services (deprecated)
@@ -136,11 +128,16 @@ Cross-video investigation using extracted segments as reference:
 
 ## Videos and Data
 
-Sample videos downloaded from [@MasivelOn](https://www.youtube.com/@MasivelOn) our favorite YouTube channel.
+Sample videos downloaded from [@MasivelOn](https://www.youtube.com/@MasivelOn), our favorite YouTube channel.
 
 Utilities:
 - `dataDownloader.py`: Download videos from YouTube
 - `downsample_videos.sh`: Process and downsample videos
+
+### Deprecated Metadata
+1. Audio Language Model Mellow
+2. YOLO
+3. Pose Estimation
 
 ## License
 
