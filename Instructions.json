@@ -1,0 +1,17 @@
+{
+    "1000": {
+      "text": "Any sign of street fight?"
+    },
+    "1001": {
+      "text": "Can you find this brand anywhere?",
+      "image": "./data/McDonald.jpg"
+    },
+    "1002": {
+      "text": "Do you see the same landscape in the videos?",
+      "video": "./data/IRAN-2025-Iran-walking-Tour-BandarAbbas-Condolence-Azadi-sguare-Daily-Masiha.mp4:100"
+    },
+    "1003": {
+      "text": "Do you see the same street in the videos?",
+      "frame": "./data/IRAN-2025-Iran-walking-Tour-BandarAbbas-Condolence-Azadi-sguare-Daily-Masiha.mp4:550"
+    }  
+}

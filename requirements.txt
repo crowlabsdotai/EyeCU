@@ -1,0 +1,47 @@
+# Core ML Libraries (CPU-only for macOS M3)
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+transformers>=4.50.0
+num2words
+
+# Computer Vision & Object Detection
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+
+# Vector Database
+chromadb>=0.4.0
+
+# Audio Processing (for ffmpeg extraction only)
+librosa>=0.10.0
+soundfile>=0.12.0
+ffmpeg-python>=0.2.0
+av
+
+# Numerical Computing
+numpy>=1.24.0
+
+# HTTP Requests (for Ollama API)
+requests>=2.31.0
+
+# ML Utilities
+accelerate>=0.20.0
+safetensors>=0.3.0
+sentencepiece>=0.1.99
+huggingface-hub>=0.20.0
+
+# System Utilities
+psutil>=5.9.0
+
+# Ollama for Phi3.5 integration
+ollama>=0.3.0
+
+# Progress bars and file handling
+tqdm>=4.65.0
+packaging>=23.0
+einops 
+timm
+autogen
+autogen-agentchat
+gradio
+ag2[openai]
