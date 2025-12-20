@@ -56,9 +56,6 @@ Coordinates agents and provides the user interface:
 - Gradio interface with real-time output streaming
 
 
-<img src="./UI.gif" width="2048"/>
-
-
 ## Installation and Deployment 
 Tested with an L4 notebook on OVH Cloud:
 ```bash
@@ -112,6 +109,8 @@ python EyeCU-v2.py ui
 2. **Wait for Indexing**: The indexing service will automatically process new videos
 3. **Query**: Use the Gradio interface to search and analyze videos
 4. **Review Evidence**: View found segments and video playback with timestamps
+
+<img src="./UI.gif" width="2048"/>
 
 ## Agent Tools
 
