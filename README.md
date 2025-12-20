@@ -14,13 +14,13 @@ It has two use cases:
 
 1. **Indexing**: Videos are split into segments, embedded using VLM2Vec, and stored in ChromaDB
 2. **Search**: User queries are embedded and matched against the video database
-3. **Analysis**: Retrieved clips are analyzed using vision-language models to generate captions
+3. **Analysis**: Retrieved segments are analyzed using vision-language models to generate captions
 4. **Synthesis**: Multi-agent system collaborates to provide comprehensive answers with evidence
 
 ## Features
 
 - **Intelligent Indexing**: Automatically processes videos into searchable segments
-- **Multimodal Search**: Search videos using text, images, video clips, or specific frames
+- **Multimodal Search**: Search videos using text, images, video segments, or specific frames
 - **Multi-Agent System**: Autonomous agents (Detective, Coordinator) collaborate to investigate queries
 - **Interactive UI**: Gradio-based interface with video playback and evidence visualization
 - **Evidence-Based Reasoning**: LLM-powered analysis with citation of relevant video segments for cross-video investigation
@@ -36,7 +36,7 @@ Processes videos and builds a searchable vector database:
 - Splits videos into segments (30 seconds by default)
 - Generates embeddings via embedding API
 - Stores embeddings in ChromaDB with metadata
-- Matches clips to instructions from `Instructions.json` for real-time detection/screening
+- Matches segments to instructions from `Instructions.json` for real-time detection/screening
 - Runs as a daemon, scanning `./videos` directory every 60 seconds
 
 ### 2. Search.py — Video Search Engine
