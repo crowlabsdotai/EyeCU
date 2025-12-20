@@ -55,9 +55,11 @@ Coordinates agents and provides the user interface:
 - **GroupChatManager**: Manages agent collaboration
 - Gradio interface with real-time output streaming
 
+
 <img src="./UI.gif" width="2048"/>
 
-## Installation/Deployment 
+
+## Installation and Deployment 
 Tested with an L4 notebook on OVH Cloud:
 ```bash
 # Setup environment
