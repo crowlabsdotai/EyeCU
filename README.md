@@ -58,7 +58,7 @@ Coordinates agents and provides the user interface:
 2. YOLO
 3. Pose Estimation
 
-<img src="./UI.gif" width="512"/>
+<img src="./UI.gif" width="2048"/>
 
 ## Installation/Deployment (tested with an L4 notebook on OVH Cloud)
 
