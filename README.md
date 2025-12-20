@@ -4,6 +4,8 @@
 
 An open-source intelligence system for videos
 
+Built with AutoGen, ChromaDB, Qwen3, VLM2Vec, and Qwen2-VL
+
 EyeCU is a multimodal video intelligence platform that combines multimodal embedding, vision-language models, and multi-agent orchestration to enable sophisticated video understanding and retrieval.
 
 It has two use cases:
@@ -154,7 +156,3 @@ We welcome contributions! If you're interested in contributing to EyeCU, please 
 For any questions or inquiries, feel free to contact us at:
 
 [Find me here](https://www.linkedin.com/in/amin-abbasloo-3a2747121/)
-
----
-
-Built with AutoGen, ChromaDB, Qwen3, VLM2Vec, and Qwen2-VL
