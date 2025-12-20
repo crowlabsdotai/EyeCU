@@ -133,7 +133,7 @@ Utilities:
 - `dataDownloader.py`: Download videos from YouTube
 - `downsample_videos.sh`: Process and downsample videos
 
-### Deprecated Metadata
+## Deprecated Metadata
 1. Audio Language Model Mellow
 2. YOLO
 3. Pose Estimation
