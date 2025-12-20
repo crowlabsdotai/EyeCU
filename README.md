@@ -38,8 +38,8 @@ Processes videos and builds a searchable vector database:
 - Splits videos into segments (30 seconds by default)
 - Generates embeddings via embedding API
 - Stores embeddings in ChromaDB with metadata
-- Matches segments to instructions from `Instructions.json` for real-time detection/screening
-- Runs as a daemon, scanning `./videos` directory every 60 seconds
+- Matches segments to instructions from `Instructions.json` for real-time detection and screening
+- Runs like a daemon, scanning `./videos` directory every 60 seconds
 
 ### 2. Search.py — Video Search Engine
 Provides search capabilities:
@@ -57,8 +57,8 @@ Coordinates agents and provides the user interface:
 
 <img src="./UI.gif" width="2048"/>
 
-## Installation/Deployment (tested with an L4 notebook on OVH Cloud)
-
+## Installation/Deployment 
+Tested with an L4 notebook on OVH Cloud:
 ```bash
 # Setup environment
 cd EyeCU
