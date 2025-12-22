@@ -71,11 +71,11 @@ wget https://ollama.com/download/ollama-linux-amd64.tgz
 tar -xvzf ollama-linux-amd64.tgz
 ./bin/ollama pull qwen3
 
-# Download models
-huggingface-cli download Qwen/Qwen2-VL-2B-Instruct --local-dir ./qwen2-vl-2b
-
 # Install dependencies
 pip install -r requirements.txt
+
+# Download models
+huggingface-cli download Qwen/Qwen2-VL-2B-Instruct --local-dir ./qwen2-vl-2b
  
 # Download and install VLM2Vec-V2.0 from: https://huggingface.co/VLM2Vec/VLM2Vec-V2.0
 cd VLM2Vec
@@ -128,7 +128,7 @@ Cross-video investigation using extracted segments as reference:
 
 ## Videos and Data
 
-Sample videos downloaded from [@MasivelOn](https://www.youtube.com/@MasivelOn), our favorite YouTube channel ❤️.
+Sample videos downloaded from [@MasivelOn](https://www.youtube.com/@MasivelOn), our favorite YouTube channel ❤️
 
 Utilities:
 - `dataDownloader.py`: Download videos from YouTube
